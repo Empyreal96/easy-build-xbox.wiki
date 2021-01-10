@@ -1,5 +1,8 @@
 # **Easy-Build's Supported Features**
 
+## **Menu**
+[Home](https://github.com/Empyreal96/easy-build-xbox/wiki)
+
 ## Currently Supported Features:
 
 - Clean or "Dirty" build through the "full" source tree.
