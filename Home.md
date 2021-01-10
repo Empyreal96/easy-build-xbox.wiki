@@ -2,6 +2,8 @@
 
 # **WIP - WIKI UNDER CONSTRUCTION**
 
+## **Menu**
+## [Supported and Planned Features](https://github.com/Empyreal96/easy-build-xbox/wiki/Supported-and-Planned-Features)
 
 # **Preface**
 I started this tool as a for-fun project with no original aim (Much like Easy-Build NT5).
