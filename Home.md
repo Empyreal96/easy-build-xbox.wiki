@@ -5,9 +5,9 @@
 
 # **Preface**
 I started this tool as a for-fun project with no original aim (Much like Easy-Build NT5).
-I saw the Xbox source more as the NT based tree, than *the* Xbox console code.. Which makes this tool a bit different I guess.
+I saw the Xbox source more as the NT based tree, than *the* Xbox console code.. Which makes this tool a bit different I guess. One drawback is I only know Batch script and basic C# (See Easy-Build NT5's Easy-Patcher)
 
-Sadly I have been out of the Xbox modding scene, but I plan on setting up an old Xbox to to 'real world' testing in the future!
+Sadly I have been out of the Xbox modding scene for years, but I plan on setting up an old Xbox to do 'real world' testing in the future!
 
 # **What's the aim of this project?**
 *Originally none.. (But it seems to have gained interest in the right places)*
