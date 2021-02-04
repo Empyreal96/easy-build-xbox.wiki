@@ -41,7 +41,7 @@ I Will be adding features as time goes on, the first is adding a bit more functi
 
 ## **How To Use?**
 
-[**Please Visit the Wiki**](https://github.com/Empyreal96/easy-build-xbox/wiki/Build-Verification-Testing-Monitor-Wiki) for more details on using BVTMonitor, Tips on editing the Script and other info
+[**Click here**](https://github.com/Empyreal96/easy-build-xbox/wiki/Build-Verification-Testing-Monitor-Wiki) for more details on using BVTMonitor, Tips on editing the Script and other info
 
 - Setup the BVT Folder/Drive, and make sure it has Sharing Enabled and a Network Address assigned.
 - Load BVTMonitor and follow onscreen instructions until you see `Waiting for Connection.`
