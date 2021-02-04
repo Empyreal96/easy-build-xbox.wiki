@@ -8,7 +8,7 @@
 
 ### [Modifying Easy-Build](https://github.com/Empyreal96/easy-build-xbox/wiki/Modifying-Easy-Build)
 
-### [BVTMonitor](https://github.com/Empyreal96/easy-build-xbox/wiki/Build-Verification-Testing-Monitor-Wiki)
+### [BVTMonitor](https://github.com/Empyreal96/easy-build-xbox/wiki/BVTMonitor)
 
 
 
