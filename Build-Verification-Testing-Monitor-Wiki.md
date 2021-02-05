@@ -23,6 +23,12 @@ I will try to add more 'detailed' info on parts of the Script and Plans for the 
 
 
 
+### NOTES ON TESTING:
+- For now, its very **unlikely** that the BIOS will boot on the Standard XEMU Alone.
+- A custom fork will be needed, one that supports BIOS 'Visor' hacked builds.. look at [this PR](https://github.com/mborgerson/xemu/pull/100) *I think its this one anyway*
+- If you change the `2bl.img` and `remainder.img` from a bios of your choice, not all of them will work.. (Complex Retail)
+- MCPX 1.1 is recommended so there may be issues, **don't quote me on this one!**
+
 ## What *Exactly* is this utility? 
 
 This script's sole purpose is to provide a 'Bridge' between the Build VM running Easy-Build, and the excellent Xbox Emulator XEMU running outside the VM on the host machine. This allows source built files to be tested almost immediately!
