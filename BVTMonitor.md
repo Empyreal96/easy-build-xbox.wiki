@@ -11,9 +11,16 @@
 
 <img src="https://github.com/Empyreal96/easy-build-xbox/raw/main/BVTmenu.png" alt="Menu" style="zoom: 67%;" />
 
+
 BVTMonitor is a tool to simulate a BVT XBOX, to allow building and deploying a compiled Kernel and other files. This tool is aimed at people who are making code edits and want an almost automated process for deploying the files to the BVT.
 
 I Will be adding features as time goes on, the first is adding a bit more functionality, and allowing xemu's IP to be exposed to the Build VM for debugging, better deployments and to be able to use more internal source tools
+
+### NOTES ON TESTING:
+- For now, its very **unlikely** that the BIOS will boot on the Standard XEMU Alone.
+- A custom fork will be needed, one that supports BIOS 'Visor' hacked builds.. look at [this PR](https://github.com/mborgerson/xemu/pull/100) *I think its this one anyway*
+- If you change the `2bl.img` and `remainder.img` from a bios of your choice, not all of them will work.. (Complex Retail)
+- MCPX 1.1 is recommended so there may be issues, **don't quote me on this one!**
 
 
 ## **What does it contain?**
