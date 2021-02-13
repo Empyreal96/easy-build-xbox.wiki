@@ -10,6 +10,7 @@
 
 ### [BVTMonitor](https://github.com/Empyreal96/easy-build-xbox/wiki/BVTMonitor)
 
+### [Xbox 4400 Source Info](https://github.com/Empyreal96/xbox-original-info/wiki/Xbox-Original-4400-Source-Info-Wiki)
 
 
 ### **Preface**
