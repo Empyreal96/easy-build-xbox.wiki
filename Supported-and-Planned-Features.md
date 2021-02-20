@@ -4,8 +4,17 @@
 
 [Home](https://github.com/Empyreal96/easy-build-xbox/wiki)
 
+## Not working:
+
+- Bioses built with this code are incompatible with `1.6` and `1.6b` consoles, this is because it uses the XCalibur Video Encoder and I/Easy-Build lacks that source
+
+
+
 ## Currently Supported Features:
 
+- Xbox SDK 4400 can be built (with missing docs from an earlier xdk)
+- Xbox Shell Extension builds
+- Building on Windows x64 (some issues)
 - Various extra tools added to Build Lists
 - EEPROM creation is supported
 - Build a BIOS with BIOSPack
@@ -28,4 +37,4 @@
 
 - Automated Build and Binplace.
 - Improve 'Postbuild' Scripts
-- Debugging over Virtual Serial Port between XEMU and VM/HOST
+- Debugging between XEMU/Console and VM/HOST
