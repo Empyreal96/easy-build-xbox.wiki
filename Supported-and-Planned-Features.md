@@ -6,7 +6,9 @@
 
 ## Not working:
 
-- Bioses built with this code are incompatible with `1.6` and `1.6b` consoles, this is because it uses the XCalibur Video Encoder and I/Easy-Build lacks that source
+- Bioses built with this code are incompatible with `1.6` and `1.6b` consoles, this is because it uses the XCalibur Video Encoder and I/Easy-Build lacks that source.
+
+- Compiling on Windows XP x86 with Easy-Build causes compiler errors with `c*.dll`s.. No idea why yet but currently XP is NOT supported by this tool.
 
 
 
