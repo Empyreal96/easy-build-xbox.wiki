@@ -4,7 +4,7 @@
 
 ## **Menu**
 
-### [Supported,Planned and Broken Features](https://github.com/Empyreal96/easy-build-xbox/wiki/Supported-and-Planned-Features)
+### [Supported, Planned and Broken Features](https://github.com/Empyreal96/easy-build-xbox/wiki/Supported-and-Planned-Features)
 
 ### [Modifying Easy-Build](https://github.com/Empyreal96/easy-build-xbox/wiki/Modifying-Easy-Build)
 
