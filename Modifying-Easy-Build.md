@@ -23,6 +23,8 @@ Note: I will add to this *slowly* over time, for now it's quite short.
 
 ## easy-build-xinit.cmd
 
+**NOTE:** - Keep in mind that you may run in to missing files if you use a different or smaller tree.
+
 This file sets up the razzle build environment, ready for Easy-Build.
 
 ### Using Easy-Build with a different Xbox tree
