@@ -6,7 +6,10 @@
 
 ## Not working:
 
-- Bioses built with this code are incompatible with `1.6` and `1.6b` consoles, this is because it uses the XCalibur Video Encoder and I/Easy-Build lacks that source.
+- Bioses built with this code are incompatible with `1.6` and `1.6b` consoles, this is because it uses the XCalibur TV Encoder and I/Easy-Build lacks that source. There are likely other things required to allow
+the 4400 tree to be brought up on a `1.6(b)`..
+
+- `rombld.exe` used to "officially" build the BIOS ROM will NOT output a working bios file.
 
 - Compiling on Windows XP x86 with Easy-Build causes compiler errors with `c*.dll`s.. No idea why yet but currently XP is NOT supported by this tool.
 
@@ -14,6 +17,9 @@
 
 ## Currently Supported Features:
 
+- Transfer XDK Launcher to (mainly Retail-Converted) Debug Kit.
+- Launch Debugging session over XBDM (Xbox Debug Monitor)
+- Easy-access to XDK tools to interact with Debug Kit
 - Xbox SDK 4400 can be built (with missing docs from an earlier xdk)
 - Xbox Shell Extension builds
 - Building on Windows x64 (some issues)
@@ -39,4 +45,4 @@
 
 - Automated Build and Binplace.
 - Improve 'Postbuild' Scripts
-- Debugging between XEMU/Console and VM/HOST
+- Support Serial Debugging (Hardware needed for this)
